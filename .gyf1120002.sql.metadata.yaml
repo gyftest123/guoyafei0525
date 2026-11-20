@@ -1,0 +1,10 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Script
+metadata:
+  name: 13735a4b-0aeb-4e76-a911-583ef94dbe06
+spec:
+  sqlType: ByteHouseSql
+  engineType: bhce
+  engineCluster: '1930'
+  parameterValues: {}
+  type: sql

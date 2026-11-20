@@ -1,0 +1,10 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Script
+metadata:
+  name: a2251a1f-5061-4962-ad91-01829cfcd1cc
+spec:
+  sqlType: StarRocksSql
+  engineType: emr_olap
+  engineCluster: cdw-4u7ss9mdys2wj1rungi9
+  parameterValues: {}
+  type: sql

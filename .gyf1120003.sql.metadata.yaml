@@ -1,0 +1,11 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Script
+metadata:
+  name: 59911bbf-ecf5-4596-8f57-1ae6924e2de1
+spec:
+  sqlType: ByteHouseSql
+  engineType: bhcdw
+  engineCluster: coraltwo
+  engineQueue: vw-coraltwo2100052957-coraltwo
+  parameterValues: {}
+  type: sql
