@@ -1,0 +1,20 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Script
+metadata:
+  name: 91f09d3b-f09d-41ec-a367-9ece54cd95cd
+spec:
+  environments: []
+  arguments: []
+  requirements: []
+  executeParam:
+    image:
+      imageUrl: dataleap-ap-southeast-1.cr.volces.com/studio/runtime_light:online
+    cpuCores: 1
+    memoryMb: 4096
+  resources: []
+  retryPolicy:
+    timeoutSeconds: 0
+  computingResourceGroupId: 1010
+  kernelType: python_kubernetes
+  type: python
+  parameterValues: {}

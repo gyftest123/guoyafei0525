@@ -1,0 +1,11 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Script
+metadata:
+  name: 41852578-475c-4b78-9064-6a08a9da4b75
+spec:
+  sqlType: SparkSql
+  engineType: emr
+  engineCluster: emr-2dafd1abadd7bf950aa0
+  engineQueue: root.default
+  parameterValues: {}
+  type: sql

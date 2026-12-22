@@ -1,0 +1,10 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Script
+metadata:
+  name: 0f23b0a0-0f6e-4c94-857f-239248a6dc81
+spec:
+  sqlType: DorisSql
+  engineType: emr
+  engineCluster: emr-e2f500aeffafd2d2f928
+  parameterValues: {}
+  type: sql
