@@ -1,0 +1,11 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Script
+metadata:
+  name: 877cf172-5dc1-4bc8-9eac-2cdaef9b5f72
+spec:
+  sqlType: HiveSql
+  engineType: emr
+  engineCluster: emr-8104106a502ad0c58203
+  engineQueue: root.default
+  parameterValues: {}
+  type: sql
