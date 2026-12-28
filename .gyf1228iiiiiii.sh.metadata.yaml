@@ -1,0 +1,18 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Script
+metadata:
+  name: 534889a0-9abe-4cae-8276-60f64709e2ef
+spec:
+  environments: []
+  arguments: []
+  executeParam:
+    image:
+      imageUrl: ''
+    cpuCores: 1
+    memoryMb: 4096
+  resources: []
+  retryPolicy:
+    timeoutSeconds: 0
+  computingResourceGroupId: 1010
+  type: shell
+  parameterValues: {}
