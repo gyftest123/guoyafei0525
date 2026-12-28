@@ -1,0 +1,23 @@
+apiVersion: newide.studio.dataleap.volc/v1
+kind: Pipeline
+metadata:
+  name: New_pipeline_2026_12_28_15_42_20
+spec:
+  description: ''
+  runAs: Account/2100052957
+  trigger:
+    type: SCHEDULED
+    pauseStatus: UNPAUSED
+    frequency: daily
+    cronExpression: 41 00 * * *
+    priority: d5
+  activities:
+    - name: sql_1
+      type: sql
+      source: WORKSPACE
+      path: /Workspace/Private/Main_account/guoyafei_github1228/emrhive1223.sql
+      sqlType: HiveSql
+      engineType: emr
+      engineCluster: emr-8104106a502ad0c58203
+      engineQueue: root.default
+  schedulingResourceGroupId: 1008
